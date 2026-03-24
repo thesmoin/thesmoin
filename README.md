@@ -1,3 +1,29 @@
+<h1 align="center">Hi 👋, I'm The Founder of TheSMO</h1>
+<h3 align="center">Building Digital Tools & SaaS Ecosystems for Everyone</h3>
+
+<p align="center">
+  <a href="https://thesmo.in" target="_blank">
+    <img src="https://img.shields.io/badge/Website-TheSMO.in-blue?style=for-the-badge&logo=google-chrome" alt="TheSMO" />
+  </a>
+</p>
+
+Welcome to my GitHub! I believe in **"Sharing is Caring"**. Here, I share beginner-friendly codes, scripts, and templates that I use to build my own SaaS platform, so you can learn and build your own projects.
+
+### 🛠️ Languages and Tools I Use:
+<p align="left"> 
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+</p>
+
+### 🌱 What you will find here:
+- Free HTML/CSS Templates for Portfolios
+- Simple PHP utility scripts (File Upload, Form Handlers)
+- Beginner-friendly web development resources
+
+📫 **How to reach me:** [support@thesmo.in](mailto:support@thesmo.in)
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/7starsaheb) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/7starsaheb) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/7starsaheb) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/7starsaheb) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@we07) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:admin@thesmo.in) 
